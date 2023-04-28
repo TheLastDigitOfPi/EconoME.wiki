@@ -40,3 +40,15 @@ Some of the Easter eggs include:
 ![Start Screen](https://user-images.githubusercontent.com/105528234/235052286-1f3f0e26-79b5-4b91-97b4-26cb8882fe06.gif)
 
 ## Coding Features
+I learned of lot of coding practices throughout development. Here are a few that I believe show off some clean coding techniques.
+
+### XML Summaries
+XML Summaries are a documentation feature that gives clarity on how and what the code should be doing.
+![XML Summary](https://user-images.githubusercontent.com/105528234/235053470-3878c759-0ef2-4b3c-a857-bbf9cb419ff0.png)
+These summaries help limit the use of random functions as well as creates a sort of contract for whoever wants to call the function. It also pairs great with Visual Studio with function highlighting.
+![XML Summary highlight](https://user-images.githubusercontent.com/105528234/235053488-b8c07fae-5e74-4fe1-b103-b1e51c636a91.png)
+
+### Guard Clauses and Try-Out Functions
+Guard clauses can quickly stop the execution of a function when prerequisites are not met, which pair greatly with Try-Out functions. Try-Out functions are functions that will return a Boolean value for whether its execution was successful, as well as "Out" the data that will be used if the function was successful.
+![image](https://user-images.githubusercontent.com/105528234/235054236-af77aa93-5cfc-4559-a031-3289e6db6d87.png)
+
