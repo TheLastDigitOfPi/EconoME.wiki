@@ -19,6 +19,7 @@ Some of the Easter eggs include:
 * Breakable trees
 * A wandering dragon
 * Hidden carrot monsters that pop up when clicked
+
 ![Start Screen](https://user-images.githubusercontent.com/105528234/235052286-1f3f0e26-79b5-4b91-97b4-26cb8882fe06.gif)
 
 ## Coding Features
